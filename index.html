@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abhi Raundal — Teerth Realties, Pune</title>
+<meta name="description" content="Abhi Raundal leadership at Teerth Realties and his role in driving efficient, transparent and modern real estate development in Pune.">
+<meta name="keywords" content="abhi raundal, abhi raundal teerth, abhi raundal pune, teerth realties pune, teerth realties, teerth realties director, director of teerth realties">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://abhiraundalteerth.onrender.com/">
+<meta name="google-site-verification" content="fbvG9EnHPN4up8yiQsbLGhGsgPQvoSJH1VjNL25T9Sg" />
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --ink: #0f0e0c;
+  --paper: #f7f4ef;
+  --rust: #c94b2c;
+  --rust-dark: #a33a20;
+  --sand: #e8dfd0;
+  --stone: #b5a89a;
+  --mist: #f0ece5;
+  --text: #2a2520;
+  --text-soft: #7a6e65;
+  --line: rgba(181,168,154,0.4);
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Manrope', sans-serif;
+  background: var(--paper);
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+/* ─── SCROLLBAR ─── */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--paper); }
+::-webkit-scrollbar-thumb { background: var(--rust); }
+
+/* ─── NAV ─── */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 200;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 0 2.5rem; height: 52px;
+  background: var(--ink);
+}
+.nav-brand {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.15rem; letter-spacing: 0.12em;
+  color: var(--paper);
+}
+.nav-brand span { color: var(--rust); }
+.nav-menu { display: flex; gap: 2rem; list-style: none; }
+.nav-menu a {
+  font-size: 0.7rem; font-weight: 600; letter-spacing: 0.14em;
+  text-transform: uppercase; color: var(--stone);
+  text-decoration: none; transition: color 0.2s;
+}
+.nav-menu a:hover { color: var(--rust); }
+
+/* ─── HERO ─── */
+.hero {
+  margin-top: 52px;
+  display: grid;
+  grid-template-columns: 55% 45%;
+  min-height: calc(100vh - 52px);
+  background: var(--ink);
+}
+
+.hero-main {
+  padding: 4rem 3.5rem 3rem;
+  display: flex; flex-direction: column; justify-content: space-between;
+  border-right: 1px solid rgba(255,255,255,0.07);
+  position: relative; overflow: hidden;
+}
+
+.hero-main::before {
+  content: 'PUNE';
+  position: absolute; bottom: -1rem; left: -0.5rem;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 18rem; line-height: 1; letter-spacing: -0.02em;
+  color: rgba(255,255,255,0.025); pointer-events: none;
+  user-select: none;
+}
+
+.hero-kicker {
+  display: flex; align-items: center; gap: 0.8rem;
+  font-size: 0.68rem; font-weight: 600; letter-spacing: 0.22em;
+  text-transform: uppercase; color: var(--rust);
+  margin-bottom: 2rem;
+}
+.hero-kicker::before {
+  content: ''; display: block;
+  width: 30px; height: 2px; background: var(--rust);
+}
+
+.hero-headline {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(4.5rem, 9vw, 8rem);
+  line-height: 0.92; letter-spacing: 0.01em;
+  color: var(--paper);
+  margin-bottom: 2rem;
+}
+.hero-headline .accent { color: var(--rust); display: block; }
+
+.hero-subhead {
+  font-family: 'Libre Baskerville', serif;
+  font-size: 1.05rem; font-style: italic;
+  color: var(--stone); line-height: 1.7;
+  max-width: 460px; margin-bottom: 3rem;
+}
+
+.hero-meta {
+  display: flex; gap: 2.5rem; align-items: flex-end;
+}
+.hero-meta-item {}
+.hero-meta-val {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2.2rem; letter-spacing: 0.05em;
+  color: var(--paper); line-height: 1;
+}
+.hero-meta-lbl {
+  font-size: 0.65rem; font-weight: 600; letter-spacing: 0.15em;
+  text-transform: uppercase; color: var(--stone); margin-top: 0.25rem;
+}
+
+.hero-sidebar {
+  display: flex; flex-direction: column;
+  background: var(--paper);
+}
+.hs-block {
+  flex: 1; padding: 2.5rem 2.5rem;
+  border-bottom: 1px solid var(--line);
+  display: flex; flex-direction: column; justify-content: center;
+}
+.hs-block:last-child { border-bottom: none; }
+
+.hs-label {
+  font-size: 0.65rem; font-weight: 700; letter-spacing: 0.2em;
+  text-transform: uppercase; color: var(--rust);
+  margin-bottom: 0.7rem;
+}
+.hs-heading {
+  font-family: 'Libre Baskerville', serif;
+  font-size: 1.1rem; font-weight: 700;
+  color: var(--ink); line-height: 1.35; margin-bottom: 0.7rem;
+}
+.hs-text {
+  font-size: 0.85rem; line-height: 1.75;
+  color: var(--text-soft);
+}
+
+.hs-edu {
+  display: flex; align-items: flex-start; gap: 0.9rem;
+  padding: 1rem; background: var(--ink); border-radius: 3px; margin-top: 1rem;
+}
+.hs-edu-icon { font-size: 1.3rem; flex-shrink: 0; }
+.hs-edu strong { display: block; font-size: 0.8rem; font-weight: 600; color: var(--paper); margin-bottom: 0.15rem; }
+.hs-edu span { font-size: 0.73rem; color: var(--stone); }
+
+/* ─── TICKER ─── */
+.ticker {
+  background: var(--rust);
+  overflow: hidden; white-space: nowrap;
+  padding: 0.6rem 0; border-top: none;
+}
+.ticker-inner {
+  display: inline-flex; gap: 0;
+  animation: ticker 22s linear infinite;
+}
+.ticker-item {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 0.95rem; letter-spacing: 0.12em;
+  color: var(--paper); padding: 0 2.5rem;
+}
+.ticker-item::after {
+  content: '●'; margin-left: 2.5rem; opacity: 0.5; font-size: 0.5rem; vertical-align: middle;
+}
+@keyframes ticker {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ─── SECTION COMMONS ─── */
+.s-label {
+  font-size: 0.65rem; font-weight: 700; letter-spacing: 0.22em;
+  text-transform: uppercase; color: var(--rust);
+  display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.8rem;
+}
+.s-label::before { content: ''; display: block; width: 20px; height: 2px; background: var(--rust); }
+
+.s-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  letter-spacing: 0.04em; color: var(--ink); line-height: 1.05;
+  margin-bottom: 1rem;
+}
+
+.s-body {
+  font-size: 0.9rem; line-height: 1.82; color: var(--text-soft);
+  margin-bottom: 0.85rem;
+}
+
+/* ─── ABOUT ─── */
+.about {
+  display: grid; grid-template-columns: 1fr 1fr;
+  background: var(--mist);
+}
+.about-col { padding: 3rem 3rem; }
+.about-col:first-child { border-right: 1px solid var(--line); }
+
+/* ─── SYSTEMS ─── */
+.systems { background: var(--paper); padding: 3rem 3rem; }
+.systems-inner {
+  display: grid; grid-template-columns: 1fr 2fr; gap: 3rem; align-items: start;
+}
+.systems-cards {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem;
+}
+.sys-card {
+  background: var(--mist); padding: 1.5rem 1.3rem;
+  border-left: 3px solid transparent;
+  transition: border-color 0.25s, box-shadow 0.25s;
+}
+.sys-card:hover {
+  border-left-color: var(--rust);
+  box-shadow: 2px 0 12px rgba(201,75,44,0.08);
+}
+.sys-card-icon { font-size: 1.4rem; margin-bottom: 0.7rem; }
+.sys-card-title {
+  font-size: 0.78rem; font-weight: 700; letter-spacing: 0.06em;
+  text-transform: uppercase; color: var(--ink); margin-bottom: 0.5rem;
+}
+.sys-card-text { font-size: 0.82rem; line-height: 1.65; color: var(--text-soft); }
+
+/* ─── DARK BAND ─── */
+.dark-band {
+  background: var(--ink);
+  display: grid; grid-template-columns: 1fr 1fr;
+}
+.db-col {
+  padding: 3rem 3rem;
+  border-right: 1px solid rgba(255,255,255,0.06);
+}
+.db-col:last-child { border-right: none; }
+.db-col .s-label { color: var(--rust); }
+.db-col .s-label::before { background: var(--rust); }
+.db-col .s-title { color: var(--paper); }
+.db-col .s-body { color: rgba(181,168,154,0.75); }
+
+/* ─── PILLARS (HORIZONTAL) ─── */
+.pillars { background: var(--sand); padding: 3rem 3rem; }
+.pillars-header { margin-bottom: 2rem; }
+.pillars-row {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 0; border: 1px solid var(--line); overflow: hidden;
+}
+.pillar-cell {
+  padding: 2rem 1.8rem;
+  border-right: 1px solid var(--line);
+  transition: background 0.25s;
+}
+.pillar-cell:last-child { border-right: none; }
+.pillar-cell:hover { background: rgba(201,75,44,0.05); }
+.pillar-num {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2.5rem; color: rgba(201,75,44,0.2); line-height: 1;
+  margin-bottom: 0.8rem;
+}
+.pillar-title {
+  font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--ink); margin-bottom: 0.6rem;
+}
+.pillar-text { font-size: 0.83rem; line-height: 1.7; color: var(--text-soft); }
+
+/* ─── VISION ─── */
+.vision {
+  background: var(--paper);
+  display: grid; grid-template-columns: 2fr 1fr;
+}
+.vision-left { padding: 3rem 3rem; border-right: 1px solid var(--line); }
+.vision-right {
+  background: var(--rust); padding: 3rem 2.5rem;
+  display: flex; flex-direction: column; justify-content: center;
+}
+.vision-right .s-title { color: var(--paper); font-size: 1.8rem; }
+.vision-right .s-label { color: rgba(247,244,239,0.7); }
+.vision-right .s-label::before { background: rgba(247,244,239,0.5); }
+
+.vision-list {
+  list-style: none; margin-top: 1.5rem;
+  display: flex; flex-direction: column; gap: 0.7rem;
+}
+.vision-list li {
+  display: flex; gap: 0.7rem; align-items: flex-start;
+  font-size: 0.85rem; line-height: 1.6; color: rgba(247,244,239,0.85);
+}
+.vision-list li::before {
+  content: '→'; flex-shrink: 0;
+  color: rgba(247,244,239,0.5); margin-top: 0.05rem;
+}
+
+.vision-points { margin-top: 1.5rem; display: flex; flex-direction: column; gap: 0; }
+.vp {
+  display: grid; grid-template-columns: 2.5rem 1fr;
+  gap: 1rem; padding: 1.2rem 0;
+  border-bottom: 1px solid var(--line); align-items: flex-start;
+}
+.vp:last-child { border-bottom: none; }
+.vp-num {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.5rem; color: var(--rust); line-height: 1;
+}
+.vp-title {
+  font-size: 0.8rem; font-weight: 700; letter-spacing: 0.06em;
+  text-transform: uppercase; color: var(--ink); margin-bottom: 0.3rem;
+}
+.vp-text { font-size: 0.85rem; line-height: 1.65; color: var(--text-soft); }
+
+/* ─── RECOGNITION ─── */
+.recognition {
+  background: var(--mist);
+  display: grid; grid-template-columns: 1fr 1fr;
+}
+.rec-col { padding: 3rem 3rem; }
+.rec-col:first-child { border-right: 1px solid var(--line); }
+
+/* ─── FAQ ─── */
+.faq { background: var(--paper); padding: 3rem 3rem; }
+.faq-wrap { max-width: 780px; }
+.faq-header { margin-bottom: 1.8rem; }
+.faq-item { border-bottom: 1px solid var(--line); }
+.faq-q {
+  display: flex; justify-content: space-between;
+  align-items: center; gap: 1rem;
+  padding: 1rem 0; cursor: pointer;
+}
+.faq-q-text {
+  font-family: 'Libre Baskerville', serif;
+  font-size: 0.98rem; font-weight: 700; color: var(--ink);
+}
+.faq-toggle {
+  width: 28px; height: 28px; flex-shrink: 0;
+  background: var(--sand); border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1rem; color: var(--rust); font-weight: 300;
+  transition: background 0.25s, transform 0.3s;
+}
+.faq-item.open .faq-toggle { background: var(--rust); color: var(--paper); transform: rotate(45deg); }
+.faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.35s ease; }
+.faq-answer-inner {
+  padding: 0 0 1rem;
+  font-size: 0.88rem; line-height: 1.78; color: var(--text-soft);
+}
+.faq-item.open .faq-answer { max-height: 150px; }
+
+/* ─── FOOTER ─── */
+footer {
+  background: var(--ink);
+  display: grid; grid-template-columns: 1fr 1fr;
+  border-top: 3px solid var(--rust);
+}
+.footer-col { padding: 2.5rem 3rem; }
+.footer-col:first-child { border-right: 1px solid rgba(255,255,255,0.07); }
+.footer-wordmark {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2rem; letter-spacing: 0.08em;
+  color: var(--paper); margin-bottom: 0.4rem;
+}
+.footer-wordmark span { color: var(--rust); }
+.footer-tagline {
+  font-size: 0.75rem; font-weight: 500; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--stone); opacity: 0.7;
+}
+.footer-right-text {
+  font-family: 'Libre Baskerville', serif;
+  font-size: 0.9rem; font-style: italic;
+  color: var(--stone); line-height: 1.7; opacity: 0.75;
+}
+.footer-copy {
+  font-size: 0.7rem; color: rgba(181,168,154,0.35);
+  letter-spacing: 0.06em; margin-top: 1.5rem;
+}
+
+/* ─── ANIMATIONS ─── */
+.reveal {
+  opacity: 0; transform: translateY(20px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.reveal.in { opacity: 1; transform: none; }
+.reveal:nth-child(2) { transition-delay: 0.08s; }
+.reveal:nth-child(3) { transition-delay: 0.16s; }
+.reveal:nth-child(4) { transition-delay: 0.24s; }
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 900px) {
+  nav { padding: 0 1.2rem; }
+  .nav-menu { display: none; }
+  .hero { grid-template-columns: 1fr; }
+  .hero-main { padding: 2.5rem 1.2rem 2rem; }
+  .hero-sidebar { border-top: 1px solid var(--line); }
+  .hs-block { padding: 1.8rem 1.2rem; }
+  .about { grid-template-columns: 1fr; }
+  .about-col { padding: 2.5rem 1.2rem; }
+  .about-col:first-child { border-right: none; border-bottom: 1px solid var(--line); }
+  .systems { padding: 2.5rem 1.2rem; }
+  .systems-inner { grid-template-columns: 1fr; gap: 2rem; }
+  .dark-band { grid-template-columns: 1fr; }
+  .db-col { padding: 2.5rem 1.2rem; border-right: none; border-bottom: 1px solid rgba(255,255,255,0.06); }
+  .pillars { padding: 2.5rem 1.2rem; }
+  .pillars-row { grid-template-columns: 1fr 1fr; }
+  .pillar-cell:nth-child(2), .pillar-cell:nth-child(4) { border-right: none; }
+  .pillar-cell:nth-child(1), .pillar-cell:nth-child(2) { border-bottom: 1px solid var(--line); }
+  .vision { grid-template-columns: 1fr; }
+  .vision-left { border-right: none; border-bottom: 1px solid var(--line); padding: 2.5rem 1.2rem; }
+  .vision-right { padding: 2.5rem 1.2rem; }
+  .recognition { grid-template-columns: 1fr; }
+  .rec-col { padding: 2.5rem 1.2rem; }
+  .rec-col:first-child { border-right: none; border-bottom: 1px solid var(--line); }
+  .faq { padding: 2.5rem 1.2rem; }
+  footer { grid-template-columns: 1fr; }
+  .footer-col { padding: 2rem 1.2rem; }
+  .footer-col:first-child { border-right: none; border-bottom: 1px solid rgba(255,255,255,0.07); }
+}
+@media (max-width: 600px) {
+  .pillars-row { grid-template-columns: 1fr; }
+  .pillar-cell { border-right: none !important; border-bottom: 1px solid var(--line); }
+  .systems-cards { grid-template-columns: 1fr; }
+  .hero-meta { flex-wrap: wrap; gap: 1.5rem; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-brand">Teerth<span>.</span>Realties</div>
+  <ul class="nav-menu">
+    <li><a href="#about">About</a></li>
+    <li><a href="#systems">Systems</a></li>
+    <li><a href="#pillars">Pillars</a></li>
+    <li><a href="#vision">Vision</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-main">
+    <div>
+      <div class="hero-kicker">Redefining Real Estate Leadership · Pune</div>
+      <h1 class="hero-headline">
+        Abhi
+        <span class="accent">Raundal</span>
+      </h1>
+      <p class="hero-subhead">
+        In a market where real estate is rapidly evolving, leadership today goes beyond managing projects; it involves anticipating trends, building efficient systems, and delivering long-term value. Abhi Raundal, Director of Teerth Realties, reflects this shift through a balanced approach that combines strategic insight with practical execution.
+      </p>
+    </div>
+    <div class="hero-meta">
+      <div class="hero-meta-item">
+        <div class="hero-meta-val">MSc</div>
+        <div class="hero-meta-lbl">Real Estate Dev.<br>Westminster</div>
+      </div>
+      <div class="hero-meta-item">
+        <div class="hero-meta-val">360°</div>
+        <div class="hero-meta-lbl">Operational<br>Involvement</div>
+      </div>
+      <div class="hero-meta-item">
+        <div class="hero-meta-val">RERA</div>
+        <div class="hero-meta-lbl">Compliance<br>Focused</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-sidebar">
+    <div class="hs-block">
+      <div class="hs-label">A Closer Look at His Role</div>
+      <div class="hs-heading">Active Across Every Stage of Development</div>
+      <p class="hs-text">Within Teerth Realties, Abhi Raundal plays an active role across key business areas including project planning, marketing, sales, procurement, and coordination. His involvement ensures that each stage of development is aligned with both organizational goals and market expectations.</p>
+      <p class="hs-text" style="margin-top:0.6rem;">Rather than functioning only at a leadership level, his approach emphasizes hands-on participation, enabling better control over execution and decision-making.</p>
+    </div>
+    <div class="hs-block">
+      <div class="hs-label">Academic Excellence</div>
+      <div class="hs-heading">Global Development Standards & Urban Planning Frameworks</div>
+      <p class="hs-text">A strong educational foundation adds depth to his professional perspective. Holding a Master's degree in Real Estate Development from the University of Westminster, Abhi Raundal has gained exposure to global development standards and urban planning frameworks.</p>
+      <div class="hs-edu">
+        <div class="hs-edu-icon">🎓</div>
+        <div>
+          <strong>Master's in Real Estate Development</strong>
+          <span>University of Westminster, London</span>
+        </div>
+      </div>
+    </div>
+    <div class="hs-block">
+      <div class="hs-label">Focus</div>
+      <div class="hs-heading">Structured Growth & Operational Clarity</div>
+      <p class="hs-text">With a focus on structured growth, operational clarity, and customer-centric development, he continues to contribute to the company's progress in Pune's competitive real estate landscape.</p>
+      <p class="hs-text" style="margin-top:0.6rem;">This academic experience enables him to approach real estate with a structured mindset, where decisions are supported by analysis, planning, and long-term feasibility.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-inner">
+    <span class="ticker-item">Project Planning</span>
+    <span class="ticker-item">Marketing Strategy</span>
+    <span class="ticker-item">Sales Leadership</span>
+    <span class="ticker-item">Procurement</span>
+    <span class="ticker-item">Team Coordination</span>
+    <span class="ticker-item">RERA Compliance</span>
+    <span class="ticker-item">Design Thinking</span>
+    <span class="ticker-item">Long-Term Value</span>
+    <span class="ticker-item">Sustainable Development</span>
+    <span class="ticker-item">Pune Real Estate</span>
+    <span class="ticker-item">Project Planning</span>
+    <span class="ticker-item">Marketing Strategy</span>
+    <span class="ticker-item">Sales Leadership</span>
+    <span class="ticker-item">Procurement</span>
+    <span class="ticker-item">Team Coordination</span>
+    <span class="ticker-item">RERA Compliance</span>
+    <span class="ticker-item">Design Thinking</span>
+    <span class="ticker-item">Long-Term Value</span>
+    <span class="ticker-item">Sustainable Development</span>
+    <span class="ticker-item">Pune Real Estate</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-col">
+    <div class="s-label reveal">Operational Efficiency</div>
+    <h2 class="s-title reveal">Driving Operational Efficiency Through Structured Systems</h2>
+    <p class="s-body reveal">One of the key focus areas in his role has been improving internal processes and operational systems. Real estate development involves multiple stakeholders and stages, making efficiency a critical factor in project success.</p>
+    <p class="s-body reveal">By implementing structured workflows and improving coordination between teams, Abhi Raundal has contributed to enhancing overall efficiency within the organization. This system-driven approach helps maintain consistency in project delivery and reduces operational challenges.</p>
+  </div>
+  <div class="about-col">
+    <div class="s-label reveal">Regulatory Landscape</div>
+    <h2 class="s-title reveal">Aligning with Modern Real Estate Practices and Regulations</h2>
+    <p class="s-body reveal">The real estate sector has become more structured with the introduction of regulatory frameworks such as RERA. Adapting to these changes requires both awareness and organizational discipline.</p>
+    <p class="s-body reveal">Abhi Raundal's approach emphasizes transparency, compliance, and accountability, ensuring that projects align with regulatory standards. This not only strengthens credibility but also builds long-term trust among buyers.</p>
+  </div>
+</section>
+
+<!-- SYSTEMS -->
+<section class="systems" id="systems">
+  <div class="systems-inner">
+    <div>
+      <div class="s-label reveal">Academic Foundation</div>
+      <h2 class="s-title reveal">Academic Excellence Supporting Real Estate Expertise</h2>
+      <p class="s-body reveal">A strong educational foundation adds depth to his professional perspective. Holding a Master's degree in Real Estate Development from the University of Westminster, <a href="https://abhiraundalteerth.netlify.app/" target="_blank">Abhi Raundal</a> has gained exposure to global development standards and urban planning frameworks.</p>
+      <p class="s-body reveal">By combining this knowledge with local market understanding, he contributes to developments that are both relevant and future-oriented.</p>
+    </div>
+    <div class="systems-cards">
+      <div class="sys-card reveal">
+        <div class="sys-card-icon">📊</div>
+        <div class="sys-card-title">Project Planning</div>
+        <p class="sys-card-text">Each stage of development is aligned with both organizational goals and market expectations for consistent results.</p>
+      </div>
+      <div class="sys-card reveal">
+        <div class="sys-card-icon">🔗</div>
+        <div class="sys-card-title">Sales & Marketing</div>
+        <p class="sys-card-text">He oversees sales strategies and marketing functions to drive business growth across all projects.</p>
+      </div>
+      <div class="sys-card reveal">
+        <div class="sys-card-icon">✅</div>
+        <div class="sys-card-title">Procurement</div>
+        <p class="sys-card-text">Streamlined procurement processes that support efficient delivery and reduce operational challenges across the organization.</p>
+      </div>
+      <div class="sys-card reveal">
+        <div class="sys-card-icon">🎯</div>
+        <div class="sys-card-title">Coordination</div>
+        <p class="sys-card-text">Improving coordination between departments to maintain consistency in project delivery and execution across all stages.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DARK BAND -->
+<section class="dark-band">
+  <div class="db-col">
+    <div class="s-label">Understanding Market Needs</div>
+    <h2 class="s-title">Understanding Market Needs and Buyer Expectations</h2>
+    <p class="s-body">Today's homebuyers are more informed and selective in their decision-making. Factors such as location, connectivity, developer credibility, and design play a crucial role in property selection.</p>
+    <p class="s-body">Recognizing these evolving expectations, Abhi Raundal focuses on aligning development strategies with market demand. His approach reflects an understanding that real estate is no longer just about construction — it is about delivering functional, efficient, and lifestyle-oriented spaces.</p>
+  </div>
+  <div class="db-col">
+    <div class="s-label">Design Integration</div>
+    <h2 class="s-title">Integrating Design Thinking into Real Estate Development</h2>
+    <p class="s-body">An important aspect of his perspective is the emphasis on architecture and design. Efficient layouts, proper space utilization, and attention to detail contribute significantly to the overall value of a project.</p>
+    <p class="s-body">By integrating design thinking into development, he ensures that projects are not only structurally sound but also aligned with modern living standards. This focus enhances both usability and long-term appeal.</p>
+  </div>
+</section>
+
+<!-- PILLARS -->
+<section class="pillars" id="pillars">
+  <div class="pillars-header">
+    <div class="s-label reveal">Core Pillars</div>
+    <h2 class="s-title reveal">What Defines His Leadership Approach</h2>
+  </div>
+  <div class="pillars-row">
+    <div class="pillar-cell reveal">
+      <div class="pillar-num">01</div>
+      <div class="pillar-title">Hands-On Participation</div>
+      <p class="pillar-text">Rather than functioning only at a leadership level, his approach emphasizes hands-on participation, enabling better control over execution and decision-making across all project stages.</p>
+    </div>
+    <div class="pillar-cell reveal">
+      <div class="pillar-num">02</div>
+      <div class="pillar-title">Global Education, Local Insight</div>
+      <p class="pillar-text">Combining a Master's from the University of Westminster with local market understanding, he contributes to developments that are both relevant and future-oriented.</p>
+    </div>
+    <div class="pillar-cell reveal">
+      <div class="pillar-num">03</div>
+      <div class="pillar-title">Structured Systems</div>
+      <p class="pillar-text">His approach focuses on structured systems, efficiency, and long-term value creation — improving workflows and maintaining consistency in project delivery.</p>
+    </div>
+    <div class="pillar-cell reveal">
+      <div class="pillar-num">04</div>
+      <div class="pillar-title">Transparency & Compliance</div>
+      <p class="pillar-text">Emphasizing transparency, compliance, and accountability ensures that projects align with regulatory standards, strengthening credibility and building long-term trust among buyers.</p>
+    </div>
+  </div>
+</section>
+
+<!-- VISION -->
+<section class="vision" id="vision">
+  <div class="vision-left">
+    <div class="s-label reveal">Looking Ahead</div>
+    <h2 class="s-title reveal">Vision for the Future of Teerth Realties</h2>
+    <p class="s-body reveal">Looking ahead, the real estate industry is expected to move toward more structured, transparent, and innovation-driven development. Sustainability, smart infrastructure, and integrated planning are becoming increasingly important.</p>
+    <p class="s-body reveal">Abhi Raundal envisions growth that is supported by these principles. By strengthening internal systems and adapting to changing market conditions, Teerth Realties aims to remain aligned with future industry trends.</p>
+    <div class="vision-points">
+      <div class="vp reveal">
+        <div class="vp-num">01</div>
+        <div>
+          <div class="vp-title">Structured Development</div>
+          <p class="vp-text">Moving toward more organized, transparent, and innovation-driven development aligned with future industry trends.</p>
+        </div>
+      </div>
+      <div class="vp reveal">
+        <div class="vp-num">02</div>
+        <div>
+          <div class="vp-title">Sustainable Infrastructure</div>
+          <p class="vp-text">Sustainability, smart infrastructure, and integrated planning are becoming increasingly important in all developments.</p>
+        </div>
+      </div>
+      <div class="vp reveal">
+        <div class="vp-num">03</div>
+        <div>
+          <div class="vp-title">Adaptive Systems</div>
+          <p class="vp-text">Strengthening internal systems and adapting to changing market conditions to remain competitive and relevant.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="vision-right">
+    <div class="s-label">Recognition</div>
+    <h2 class="s-title">Why Abhi Raundal is Gaining Recognition in Pune Real Estate</h2>
+    <p style="font-size:0.88rem; line-height:1.75; color:rgba(247,244,239,0.8); margin-bottom:1.5rem;">In a dynamic market like Pune, professionals who combine knowledge with execution stand out. Abhi Raundal is gaining recognition for his ability to balance strategic thinking with operational efficiency.</p>
+    <ul class="vision-list">
+      <li>Building structured systems that improve project reliability</li>
+      <li>Understanding market dynamics and evolving buyer expectations</li>
+      <li>Focusing on customer needs and lifestyle-oriented spaces</li>
+      <li>Strategic thinking backed by global academic excellence</li>
+      <li>Operational discipline aligned with RERA standards</li>
+      <li>Playing a key role in shaping the future of Pune real estate</li>
+    </ul>
+  </div>
+</section>
+
+<!-- RECOGNITION -->
+<section class="recognition" id="recognition">
+  <div class="rec-col">
+    <div class="s-label reveal">Why He Stands Out</div>
+    <h2 class="s-title reveal">Why Abhi Raundal is Gaining Recognition in Pune Real Estate</h2>
+    <p class="s-body reveal">In a dynamic market like Pune, professionals who combine knowledge with execution stand out. Abhi Raundal is gaining recognition for his ability to balance strategic thinking with operational efficiency.</p>
+    <p class="s-body reveal">His contribution to building structured systems, understanding market dynamics, and focusing on customer needs positions him as a notable figure in the real estate sector. As the industry continues to evolve, such approaches are expected to play a key role in shaping its future.</p>
+  </div>
+  <div class="rec-col">
+    <div class="s-label reveal">His Vision</div>
+    <h2 class="s-title reveal">Sustainable, Transparent & Well-Planned Development</h2>
+    <p class="s-body reveal">His vision includes sustainable, transparent, and well-planned real estate development. By strengthening internal systems and adapting to changing market conditions, Teerth Realties aims to remain aligned with future industry trends.</p>
+    <p class="s-body reveal">By combining global academic knowledge with local market understanding, he contributes to developments that are both relevant and future-oriented — a foundation that continues to drive recognition within Pune's real estate landscape.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="faq-wrap">
+    <div class="faq-header">
+      <div class="s-label">FAQs</div>
+      <h2 class="s-title">Frequently Asked Questions</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          <span class="faq-q-text">Who is Abhi Raundal?</span>
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-answer"><div class="faq-answer-inner">Abhi Raundal is the Director of Teerth Realties, actively involved in planning, operations, and business strategy.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          <span class="faq-q-text">What are his key responsibilities?</span>
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-answer"><div class="faq-answer-inner">He oversees project planning, sales strategies, operational systems, and coordination across departments.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          <span class="faq-q-text">What is his educational background?</span>
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-answer"><div class="faq-answer-inner">He holds a Master's degree in Real Estate Development from the University of Westminster.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          <span class="faq-q-text">What is his approach to real estate development?</span>
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-answer"><div class="faq-answer-inner">His approach focuses on structured systems, efficiency, and long-term value creation.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          <span class="faq-q-text">What is his vision for the future?</span>
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-answer"><div class="faq-answer-inner">His vision includes sustainable, transparent, and well-planned real estate development.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-col">
+    <div class="footer-wordmark">Teerth<span>.</span>Realties</div>
+    <div class="footer-tagline">Abhi Raundal · Director · Pune, India</div>
+    <div class="footer-copy">© 2025 Teerth Realties. All rights reserved.</div>
+  </div>
+  <div class="footer-col" style="display:flex; flex-direction:column; justify-content:center;">
+    <p class="footer-right-text">"Real estate is no longer just about construction — it is about delivering functional, efficient, and lifestyle-oriented spaces."</p>
+    <div class="footer-copy" style="margin-top:1rem;">Building the Future of Real Estate in Pune</div>
+  </div>
+</footer>
+
+<script>
+  // FAQ
+  function toggleFaq(el) {
+    const item = el.parentElement;
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  }
+
+  // Scroll reveal
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
